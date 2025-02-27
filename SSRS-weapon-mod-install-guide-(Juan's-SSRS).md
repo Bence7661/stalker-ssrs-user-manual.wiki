@@ -34,6 +34,10 @@ I have done the steps described below in a completely fresh Anomaly install and 
 
 Now I had this error pop it's head up when developing the modded exes and I'm pretty sure it was solved by simply replacing the `Anomaly\gamedata` folder with the one downloaded as part of step 1.
 
+* Q: Whenever I shoot my GL it randomly unscopes and I don't know why.
+
+* A: You my friend probably have the [Weapon Cover Tilt (WCT)](https://www.moddb.com/mods/stalker-anomaly/addons/weapon-cover-tilt-inertia) mod installed. Check this section out [Weapon Cover Tilt fix for SSRS](https://github.com/Bence7661/stalker-ssrs-user-manual/edit/main/README.md#weapon-cover-tilt-fix-for-ssrs)
+
 ## G.A.M.M.A. known issues for Juan's guns and fixes (This part is basically straight ripped from Juan's DC mod postings pinned messages)
 
 * Q: I get `uni_anim_core` crash when trying to load game:
