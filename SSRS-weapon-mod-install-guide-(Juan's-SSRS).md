@@ -3,7 +3,7 @@ I've decided to create a complete install guide for [Juan's "Barrett SSRS Grenad
 I have done the steps described below in a completely fresh Anomaly install and it worked flawlessly.
 
 ## Installation steps
-1. Download latest modded exes from here: [themrdemonized/xray-monolith](https://github.com/themrdemonized/xray-monolith?tab=readme-ov-file#read-the-instructions-please) v2025.2.25 used
+1. Download and install latest modded exes from here: [themrdemonized/xray-monolith](https://github.com/themrdemonized/xray-monolith?tab=readme-ov-file#read-the-instructions-please) v2025.2.25 used
     - Also download/extract the `Source code (zip)`. It does not matter where you extract it because you will need it for later.
     - Run game with (Delete shader cache ticked)
 
