@@ -15,7 +15,7 @@ I have done the steps described below in a completely fresh Anomaly install and 
  
 ![image](https://github.com/user-attachments/assets/56c47a00-acb4-4536-8764-4e59daa5315a)
 
-4. Install `Barrett SSRS Grenade Launcher` via MO2
+4. Install `Barrett SSRS Grenade Launcher` via MO2 from -> [ModDb direct download link](https://www.moddb.com/addons/start/286339) or [ModDb mod page](https://www.moddb.com/addons/barrett-ssrs-grenade-launcher)
 5. Run game in debug and spawn in the gun to test it. (G.A.M.M.A. users you guys might get `uni_anim_core` crash. Check bottom of the page for a fix)
 
 ## Q&A Troubleshooting
