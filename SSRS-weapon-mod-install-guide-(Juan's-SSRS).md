@@ -36,7 +36,7 @@ Now I had this error pop it's head up when developing the modded exes and I'm pr
 
 * Q: **Whenever I shoot my GL it randomly unscopes and I don't know why.**
 
-* A: You my friend probably have the [Weapon Cover Tilt (WCT)](https://www.moddb.com/mods/stalker-anomaly/addons/weapon-cover-tilt-inertia) mod installed. Check this section out [Weapon Cover Tilt fix for SSRS](https://github.com/Bence7661/stalker-ssrs-user-manual/edit/main/README.md#weapon-cover-tilt-fix-for-ssrs)
+* A: You my friend probably have the [Weapon Cover Tilt (WCT)](https://www.moddb.com/mods/stalker-anomaly/addons/weapon-cover-tilt-inertia) mod installed. Check this section out [Weapon Cover Tilt fix for SSRS](https://github.com/Bence7661/stalker-ssrs-user-manual#weapon-cover-tilt-fix-for-ssrs)
 
 ***
 
